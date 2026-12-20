@@ -1,1 +1,1 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.anasabdo_hub.ayadati","sha256_cert_fingerprints":["08BCC9472FA1E7793DCCC8D2F6D9774FCF0BFD51F683A94E0EF1A8A3502484B9"]}}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.anasabdo_hub.ayadati","sha256_cert_fingerprints":["08:BC:C9:47:2F:A1:E7:79:3D:CC:C8:D2:F6:D9:77:4F:CF:0B:FD:51:F6:83:A9:4E:0E:F1:A8:A3:50:24:84:B9"]}}]
